@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer mit QR-Code</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Timer mit QR-Code</h1>
+        
+        <!-- Initial State: Start Button -->
+        <div id="startSection" class="section active">
+            <button id="startBtn" class="start-button">Timer starten</button>
+        </div>
+        
+        <!-- Timer Running State -->
+        <div id="timerSection" class="section">
+            <div class="countdown-display">
+                <div id="countdown" class="countdown">10:00</div>
+                <div class="progress-container">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+                <div id="notification" class="notification hidden"></div>
+            </div>
+        </div>
+        
+        <!-- QR Code Display State -->
+        <div id="qrSection" class="section">
+            <h2>Timer abgelaufen!</h2>
+            <div id="qrcode" class="qr-container"></div>
+            <p class="qr-info">Der QR-Code verschwindet in <span id="qrTimer">20</span> Sekunden</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
